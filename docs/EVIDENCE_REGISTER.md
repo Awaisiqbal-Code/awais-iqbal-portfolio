@@ -7,7 +7,7 @@
 | github.com/awaisiqbal-dev/readersh | 28 Nov 2026 | ReaderSH case (FastAPI, Gemini/OpenAI extraction with regex fallback) |
 | github.com/awaisiqbal-dev/csr | 28 Nov 2026 | CSR case + metric rules (AUDIT_METRICS_CRITERIA_2026-11-18.md) |
 | github.com/awaisiqbal-dev/claritytrack | 28 Nov 2026 | ClarityTrack case (PROJECT_REPORT.md) |
-| github.com/awaisiqbal-dev/scholarshiphive | latest | ATMS case |
+| the attendance-system repository | latest | ATMS case |
 | github.com/Awaisiqbal-Code/resume-analyzer | 24 Sep 2026 | Resume Analyzer case |
 | github.com/Awaisiqbal-Code/creative-roots | 10 Dec 2026 | CreativeRoots case (static site, CNAME creativeroots.pk) |
 | github.com/Awaisiqbal-Code/awais-portfolio | 9 Dec 2026 | CV PDF, certificate list, education |
@@ -23,7 +23,7 @@
 
 ## Corrections vs. the overview
 - **AI Resume Analyzer**: overview says LLM/NLP; code uses NLTK + TF-IDF + scikit-learn. Site states what the code does.
-- **ATMS**: real repo is `scholarshiphive` (ASP.NET Core .NET 10, Flutter, PostgreSQL, SignalR, FCM).
+- **ATMS**: real repo is the attendance-system repository (ASP.NET Core .NET 10, Flutter, PostgreSQL, SignalR, FCM).
 - **LLM use is real elsewhere**: ReaderSH (Gemini/OpenAI) and CSR (Gemini test / Claude production adapter) — shown as evidence instead.
 - RAG, embeddings, vector DBs, Hugging Face: on CV, not in any public repo → listed as "areas of study".
 
