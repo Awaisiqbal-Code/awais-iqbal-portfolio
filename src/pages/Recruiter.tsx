@@ -23,7 +23,7 @@ export default function Recruiter() {
           <div className="stack">
             <p className="label">Recruiter view</p>
             <h1 className="h1">{PROFILE.name}, {PROFILE.title}</h1>
-            <p className="lede">Team Lead at ScholarshipHive (promoted from Agentic AI intern). Builds working software for real operations: matching, document workflows, audit metrics and AI-assisted extraction. Based in {PROFILE.location}.</p>
+            <p className="lede">Team Lead at an edtech company (promoted from Agentic AI intern). Builds working software for real operations: matching, document workflows, audit metrics and AI-assisted extraction. Based in {PROFILE.location}.</p>
           </div>
           <div className="stack no-print">
             <div className="row">
