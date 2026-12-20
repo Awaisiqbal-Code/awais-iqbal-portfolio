@@ -250,7 +250,7 @@ export const PROJECTS: Project[] = [
   },
   {
     slug: 'atms',
-    title: 'ATMS — ScholarshipHive attendance',
+    title: 'ATMS — Attendance System',
     short: 'Network-verified attendance, shifts and daily reports with a Flutter app and live admin dashboard.',
     group: 'operations',
     layers: ['workflows', 'products'],
@@ -270,7 +270,7 @@ export const PROJECTS: Project[] = [
     tradeoffs: ['Attendance rates use each employee’s earliest real attendance record instead of account creation date, so migrated accounts stay accurate.'],
     privacy: ['Account lockout after 5 failed attempts with a 15-minute cooldown.', 'Synthetic employees only in this portfolio.'],
     stack: ['ASP.NET Core (.NET 10)', 'EF Core', 'PostgreSQL', 'SignalR', 'Flutter (Dart)', 'Firebase Cloud Messaging', 'Railway (Docker)'],
-    stackSource: 'README tech-stack table of the public scholarshiphive repository',
+    stackSource: 'README tech-stack table of the public attendance-system repository',
     architecture: {
       verified: true,
       caption: 'Architecture as drawn in the repository README.',
@@ -292,7 +292,7 @@ export const PROJECTS: Project[] = [
     assets: [],
     limitations: ['Android-first; iOS not described.', 'No screenshots in the repository.'],
     next: [],
-    links: [{ label: 'Source code', href: 'https://github.com/awaisiqbal-dev/scholarshiphive', kind: 'repo' }],
+    links: [],
     evidenceNote: 'Repository inspected at its latest public commit.',
   },
   {
