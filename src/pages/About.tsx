@@ -12,8 +12,8 @@ export default function About() {
             <p className="label">About</p>
             <h1 className="h1">{PROFILE.name}</h1>
             <p className="lede">{PROFILE.title} · {PROFILE.location}</p>
-            <div className="monogram" aria-hidden="true">
-              <span>AI</span><i />
+            <div className="monogram">
+              <img src={asset('awais-iqbal.jpg')} alt="Awais Iqbal" style={{ width: '100%', height: '100%', objectFit: 'cover', borderRadius: 'inherit' }} />
             </div>
           </div>
           <div className="stack prose" style={{ maxWidth: '68ch' }}>
