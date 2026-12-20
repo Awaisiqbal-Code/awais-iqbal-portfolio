@@ -815,7 +815,7 @@
   ]
  },
  "atms": {
-  "title": "ATMS — ScholarshipHive attendance",
+  "title": "ATMS — Attendance System",
   "short": "ATMS",
   "slides": [
    {
@@ -944,10 +944,6 @@
     "eyebrow": "Close",
     "h": "Attendance that settles arguments",
     "links": [
-     [
-      "Source",
-      "github.com/awaisiqbal-dev/scholarshiphive"
-     ],
      [
       "Stack",
       "ASP.NET Core · EF Core · PostgreSQL · SignalR · Flutter · FCM"
