@@ -11,7 +11,7 @@ export const PROFILE = {
   resume: 'Awais-Iqbal-Resume.pdf', // ATS-friendly, single column; public copy has no phone number
   resumeDocx: 'Awais-Iqbal-Resume.docx', // same content as Word, for job portals that prefer .docx
   summary:
-    'Agentic AI developer who joined ScholarshipHive as an intern and was promoted to Team Lead. Builds practical software: rule-based matching, document workflows, internal tooling and AI-assisted data extraction. The flagship Processing Portal runs a study-abroad consultancy’s day-to-day operations.',
+    'Agentic AI developer who joined an edtech company as an intern and was promoted to Team Lead. Builds practical software: rule-based matching, document workflows, internal tooling and AI-assisted data extraction. The flagship Processing Portal runs a study-abroad consultancy’s day-to-day operations.',
   interests: [
     'AI / ML internships',
     'Generative AI opportunities',
@@ -27,7 +27,7 @@ export const PROFILE = {
   experience: [
     {
       role: 'Team Lead (promoted from Agentic AI Intern)',
-      org: 'ScholarshipHive',
+      org: 'Education Technology Company',
       dates: 'Sep 2026 – Dec 2026',
       text: 'Joined for a three-month Agentic AI internship and was promoted to Team Lead for the quality of delivered work. Worked on the Processing Portal and Match Maker, the CSR Chat Audit System and ATMS, and now on Processing Portal 2.0.',
       projects: ['processing-portal-match-maker', 'csr', 'atms'],
