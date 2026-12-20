@@ -9,7 +9,7 @@ export interface PageMeta {
 }
 
 const STATIC: Record<string, PageMeta> = {
-  '/': { title: 'Awais Iqbal — I build what works', description: 'AI & Generative AI Developer in Lahore. Working systems, verified evidence and live demos: the Processing Portal, Match Maker and seven more case files.' },
+  '/': { title: 'Awais Iqbal — I build what works', description: 'Agentic AI Developer in Lahore. Working systems, verified evidence and live demos: the Processing Portal, Match Maker and seven more case files.' },
   '/work': { title: 'Work — System Atlas', description: 'Eight projects grouped by purpose: admissions, operations, AI tools and client work. Search, filter or browse as a list.' },
   '/pitches': { title: 'Pitches — every project in two minutes', description: 'Short, high-level presentations: the problem, the idea and why each project is different from the usual way.' },
   '/lab': { title: 'Proof Lab', description: 'Runnable demos on synthetic data: Match Maker student-to-programme matching and a chat audit response-time calculator.' },

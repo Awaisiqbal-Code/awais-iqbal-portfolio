@@ -7,4 +7,4 @@
 Any static host works: serve `dist/client`, map unknown paths to `404.html`.
 
 ## Enabling a real AI assistant (not implemented)
-Needs a server route (e.g. Vercel function `api/ask`) that: retrieves with `src/lib/search.ts`, sends only retrieved snippets + question to the provider with a key from server env, enforces length/rate limits, returns answer + source IDs, retains nothing. Until that is built and tested the UI must keep the "Portfolio search (AI service not configured)" label.
+Needs a server route (e.g. Vercel function `api/ask`) that: retrieves with `src/lib/search.ts`, sends only retrieved snippets + question to the provider with a key from server env, enforces length/rate limits, returns answer + source IDs, retains nothing. Until that is built and tested the UI must keep saying that answers come from the case files with no AI model.

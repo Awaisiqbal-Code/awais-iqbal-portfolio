@@ -22,7 +22,7 @@ function SlideBody({ s, p }: { s: Slide; p: Pitch }) {
             <p className="pz-eyebrow">{s.eyebrow}</p>
             <h2 className="pz-title">{s.title}<span className="dot">.</span></h2>
             <p className="pz-lede">{s.lede}</p>
-            <p className="pz-by">Awais Iqbal · AI &amp; Generative AI Developer</p>
+            <p className="pz-by">Awais Iqbal · Agentic AI Developer</p>
           </div>
           {s.img ? (
             <img className="pz-cover-shot" src={asset(s.img)} alt={s.alt ?? ''} />

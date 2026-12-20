@@ -39,7 +39,7 @@ export default function Ask() {
           <p className="label">Ask</p>
           <h1 className="h1">Ask about Awais’s work</h1>
           <p className="notice acid">
-            <strong>Portfolio search (AI service not configured).</strong> This assistant is not Awais and not a language model. It searches the approved case files and quotes them, with links. It does not keep your questions.
+            <strong>Instant answers from the case files.</strong> Answers come straight from the portfolio’s own text, with links to the source, and run entirely in your browser: no AI model, nothing sent, nothing stored. It is not Awais; for anything else, email him.
           </p>
         </div>
       </section>

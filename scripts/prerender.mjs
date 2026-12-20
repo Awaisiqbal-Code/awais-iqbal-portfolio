@@ -19,7 +19,7 @@ function page(url, status = 200) {
   const title = m.title.includes('Awais Iqbal') ? m.title : `${m.title} · Awais Iqbal`;
   const canonical = SITE_URL ? `<link rel="canonical" href="${SITE_URL}${url === '/' ? '/' : url}" />` : '';
   const robots = INDEXABLE && status === 200 ? '' : '<meta name="robots" content="noindex" />';
-  const ld = url === '/' ? `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'Person', name: 'Awais Iqbal', jobTitle: 'AI & Generative AI Developer', address: { '@type': 'PostalAddress', addressLocality: 'Lahore', addressCountry: 'PK' }, sameAs: ['https://github.com/awaisiqbal-dev', 'https://www.linkedin.com/in/awais-iqbal-8529023b0'] })}</script>` : '';
+  const ld = url === '/' ? `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'Person', name: 'Awais Iqbal', jobTitle: 'Agentic AI Developer', address: { '@type': 'PostalAddress', addressLocality: 'Lahore', addressCountry: 'PK' }, sameAs: ['https://github.com/awaisiqbal-dev', 'https://www.linkedin.com/in/awais-iqbal-8529023b0'] })}</script>` : '';
   const head = `<title>${esc(title)}</title>
     <meta name="description" content="${esc(m.description)}" />
     <meta property="og:title" content="${esc(title)}" />

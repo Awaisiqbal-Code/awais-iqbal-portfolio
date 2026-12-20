@@ -1,6 +1,6 @@
 export const PROFILE = {
   name: 'Awais Iqbal',
-  title: 'AI & Generative AI Developer',
+  title: 'Agentic AI Developer',
   location: 'Lahore, Pakistan',
   positioning:
     'I build practical AI systems and working products, from intelligent workflows to measurable outcomes.',

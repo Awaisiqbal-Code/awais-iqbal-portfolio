@@ -18,7 +18,7 @@ Bundle: initial JS 117 KB gzip (target ≤200), 3D chunk 143 KB gzip, lazy.
 
 ## Not done / limitations
 - Safari/Firefox not tested (Chromium only). Screen-reader check was structural (roles, names, live regions), not a manual NVDA/VoiceOver run. 200% zoom not separately tested.
-- Real LLM assistant not built: /ask is labelled "Portfolio search (AI service not configured)".
+- Real LLM assistant not built: /ask is presented as instant answers from the case files, stating that no AI model is used.
 - No contact form (mailto + copy, by design). No OG image yet.
 - Not deployed to Vercel (no access). Preview is a hash-routed build in a private Claude artifact.
 
