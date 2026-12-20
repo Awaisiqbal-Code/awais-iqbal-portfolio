@@ -1,0 +1,7 @@
+# Design tokens
+All tokens are CSS custom properties at the top of `src/styles/global.css`.
+Colour: ink-950 #14130F, ink-900 #1E1C17, surface #25231E, surface-2 #302D26, paper #EEE8D7, paper-muted #C8C1B0, muted #AAA597, line #49463B (+ line-strong #6D6858 for control borders), acid #D9FA39 (actions, active state, headline full stop, intelligence core only), acid-ink #171A08, success/warning/danger as specified.
+Type: Playfair Display 600 (display/headings), Inter Variable (UI/body), JetBrains Mono (technical snippets). Hero clamp(48px, 6.4vw, 92px), LH 0.92, tracking −0.045em. H1 40–60, H2 30–42, body 17 (16 mobile).
+Layout: max 1440, insets 64 / 96 (≥1920) / 40 (≤1365) / 32 tablet / 20 mobile, 24px gutter; header 72/64/60; sections 96/72/52. Hero text 44 : model 56.
+Motion: 180ms control feedback; atlas assembles from an exploded stack once (1.9 s), then data packets travel the workflow paths, a pulse drops through the core, slabs breathe and the camera sways ±3.5° — all of it holds still while the pointer is on the model, pauses offscreen/hidden tab and after 45 s without interaction, and is off under prefers-reduced-motion. Hover lifts a layer; selecting one opens an exploded view. Page: headline lines rise in, sections reveal on scroll, 280 ms route fade.
+Deviation: slab spacing is 0.35 footprint widths (spec 0.22–0.28) and camera elevation 22° (spec 30–40°) — at the spec values the slabs hid each other's contents; changed to keep every layer readable.

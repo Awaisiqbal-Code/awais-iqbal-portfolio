@@ -1,0 +1,1280 @@
+{
+ "processing-portal-match-maker": {
+  "title": "Processing Portal + Match Maker",
+  "short": "Processing Portal",
+  "slides": [
+   {
+    "kind": "cover",
+    "eyebrow": "Flagship case · In production use",
+    "title": "Processing Portal + Match Maker",
+    "lede": "The operating system of a study-abroad consultancy, with matching that shows its working.",
+    "img": "media/tour/pp-10-matchmaker-results.webp",
+    "alt": "Match Maker screen ranking a demo student’s programme shortlist by fit",
+    "notes": "One system runs the whole student journey, and its matching engine explains every decision. Screens throughout use the repository’s demo data with fictional people.",
+    "id": "cover"
+   },
+   {
+    "kind": "cards",
+    "id": "problem",
+    "tone": "light",
+    "eyebrow": "The problem",
+    "h": "A student’s file lived in five places at once",
+    "items": [
+     [
+      "Scattered records",
+      "Profiles, documents and statuses were split across spreadsheets, paper and chat threads."
+     ],
+     [
+      "Shortlisting by hand",
+      "Counsellors read hundreds of programme pages and compared each against a student’s degree, CGPA and English score."
+     ],
+     [
+      "No clear owner",
+      "Nobody could see at a glance which file was waiting, and on whom."
+     ]
+    ],
+    "notes": "Set up the pain before the product. This is the daily reality of a consultancy without a system."
+   },
+   {
+    "kind": "statement",
+    "id": "promise",
+    "eyebrow": "The idea",
+    "text": "One shared record for every student, and a shortlist that explains itself."
+   },
+   {
+    "kind": "flow",
+    "id": "journey",
+    "eyebrow": "How it works",
+    "h": "One journey, computed from the file’s real state",
+    "cols": 4,
+    "items": [
+     [
+      "Registration",
+      "Profile created once, shared by every role."
+     ],
+     [
+      "Documents",
+      "Checklist; verify or return with a reason."
+     ],
+     [
+      "Processing",
+      "Officer works the file; every change is logged."
+     ],
+     [
+      "University application",
+      "Shortlisted programmes become applications."
+     ],
+     [
+      "Offer",
+      "Outcomes tracked per application."
+     ],
+     [
+      "Fee",
+      "Payment stage recorded against the file."
+     ],
+     [
+      "Visa",
+      "Consent PDFs generated per country."
+     ],
+     [
+      "Completion",
+      "Full audit history kept."
+     ]
+    ],
+    "notes": "The journey is not a manual status field. It is computed from what the file actually contains."
+   },
+   {
+    "kind": "split",
+    "id": "roles",
+    "eyebrow": "Three portals, one core",
+    "h": "Every role sees exactly its slice",
+    "img": "media/tour/pp-04-student-workspace.webp",
+    "alt": "Student workspace showing an eight-step journey with four steps complete",
+    "bullets": [
+     "Admins see operations, staff, catalogue and reports.",
+     "Officers only ever query their own students.",
+     "Students get a read-only view of their own file.",
+     "Each page lives once in a shared PHP core and is role-checked on every request."
+    ]
+   },
+   {
+    "kind": "flow",
+    "id": "matchmaker",
+    "eyebrow": "Match Maker",
+    "h": "A rule chain, not a black box",
+    "cols": 6,
+    "hot": [
+     2,
+     3,
+     4
+    ],
+    "items": [
+     [
+      "Country",
+      "Same destination country."
+     ],
+     [
+      "Level",
+      "Bachelor’s or Master’s must match."
+     ],
+     [
+      "Subject",
+      "Direct 40 points, related 28."
+     ],
+     [
+      "CGPA",
+      "Rule met: 25 points."
+     ],
+     [
+      "English",
+      "Rule met: 15 points."
+     ],
+     [
+      "Window + link",
+      "Open now 10, apply link 10."
+     ]
+    ],
+    "pills": [
+     "Ready",
+     "Direct match",
+     "Related subject",
+     "CGPA to confirm",
+     "Closed watchlist"
+    ],
+    "note": "Weights as documented in the public repository (MATCHMAKER.md).",
+    "notes": "Every programme in the country runs through the same chain. A clear miss removes it. Anything unclear stays visible and is flagged for a person to check."
+   },
+   {
+    "kind": "compare",
+    "id": "compare",
+    "eyebrow": "Why it’s different",
+    "h": "What changes for the counsellor",
+    "them": "The usual way",
+    "rows": [
+     [
+      "Matching",
+      "Memory, habit or keyword search",
+      "A fixed rule chain with a reason for every programme kept or removed"
+     ],
+     [
+      "Unclear data",
+      "Guessed, skipped or silently converted",
+      "Flagged “Check”; grades never converted between 4.0 and %"
+     ],
+     [
+      "Student data",
+      "Retyped from spreadsheets",
+      "Read by OCR from the student’s own documents, with the source shown"
+     ],
+     [
+      "Repeatability",
+      "A different answer every time",
+      "Deterministic: same input, same shortlist; no AI call needed"
+     ],
+     [
+      "Accountability",
+      "Lost in chat threads",
+      "Audit history and a pending tracker with 48-hour reminders"
+     ]
+    ],
+    "notes": "This is the core of the pitch. The difference is not more AI, it is decisions a person can trust and audit."
+   },
+   {
+    "kind": "split",
+    "id": "ocr",
+    "tone": "light",
+    "eyebrow": "Data you can trust",
+    "h": "The documents fill the profile, a person confirms it",
+    "img": "media/tour/pp-13-ocr.webp",
+    "alt": "OCR review screen comparing grades extracted from a student’s documents",
+    "bullets": [
+     "OCR reads uploaded transcripts and certificates.",
+     "A value from the student’s own document beats a spreadsheet value.",
+     "Every value shows where it came from.",
+     "Reviewed values feed straight into matching."
+    ]
+   },
+   {
+    "kind": "nums",
+    "id": "numbers",
+    "eyebrow": "Proof",
+    "h": "Running a real consultancy today",
+    "items": [
+     [
+      "400+",
+      "student profiles",
+      "Managed in the live system"
+     ],
+     [
+      "2,800+",
+      "applications",
+      "Tracked through submission"
+     ],
+     [
+      "4,700+",
+      "document records",
+      "Checked and stored"
+     ],
+     [
+      "1,000+",
+      "programmes",
+      "In the matching catalogue"
+     ]
+    ],
+    "source": "Source: Processing Portal public README, December 2026. Figures from one consultancy’s live system, reported by its operator; not independently audited.",
+    "notes": "Be precise: these are usage figures from one business, not separate customers."
+   },
+   {
+    "kind": "cards",
+    "id": "trust",
+    "eyebrow": "Under the hood",
+    "h": "Built to be safe, simple and boring to run",
+    "items": [
+     [
+      "Security",
+      "bcrypt passwords, forced first-login change, lockout, single session, idle logout, CSRF protection and an activity log."
+     ],
+     [
+      "Safe migrations",
+      "Every migration takes a verified backup first and aborts if a core table would lose rows."
+     ],
+     [
+      "Easy to operate",
+      "Server-rendered PHP 8, SQLite (PostgreSQL-ready), Docker on Railway. No build step: files plus a database."
+     ]
+    ]
+   },
+   {
+    "kind": "flow",
+    "id": "v2",
+    "eyebrow": "Coming in 2.0 · In development",
+    "h": "From shortlist to submitted, without the paperwork",
+    "cols": 4,
+    "hot": [
+     1,
+     2,
+     3
+    ],
+    "items": [
+     [
+      "Read the profile",
+      "Starts from the student’s verified profile, documents and OCR data already in the portal."
+     ],
+     [
+      "ATS-friendly résumé",
+      "Writes the student’s CV itself, in a clean format that applicant tracking systems can read."
+     ],
+     [
+      "Apply to the shortlist",
+      "Fills in and submits applications to the shortlisted universities in the student’s field."
+     ],
+     [
+      "Handle every application",
+      "Follows each application through to the outcome, so nothing waits on manual follow-up."
+     ]
+    ],
+    "note": "Roadmap: Processing Portal 2.0 is being built now. Nothing on this slide is live yet; when it ships, the product is complete.",
+    "notes": "Be clear this is the next version, not today’s system. Today the portal shortlists with reasons; 2.0 turns that shortlist into a résumé and submitted applications, and manages them to the end."
+   },
+   {
+    "kind": "close",
+    "eyebrow": "What’s next",
+    "h": "Open for questions, and for collaboration",
+    "next": [
+     [
+      "Processing Portal 2.0",
+      "Auto-written ATS-friendly résumés, and applications filled, submitted and handled end to end. In development."
+     ],
+     [
+      "Wider matching",
+      "Record university type for every country, starting with Italy, and move the PostgreSQL data layer into production."
+     ]
+    ],
+    "links": [
+     [
+      "Source",
+      "github.com/awaisiqbal-dev/processing-portal"
+     ],
+     [
+      "Email",
+      "hafizawaisiqbal40@gmail.com"
+     ],
+     [
+      "Built by",
+      "Awais Iqbal, Lahore"
+     ]
+    ],
+    "notes": "Next steps are plans, not delivered features. 2.0 is in active development.",
+    "id": "close"
+   }
+  ]
+ },
+ "readersh": {
+  "title": "ReaderSH",
+  "short": "ReaderSH",
+  "slides": [
+   {
+    "kind": "cover",
+    "eyebrow": "Admissions · Data service",
+    "title": "ReaderSH",
+    "lede": "Admission requirements that keep themselves current: read from the source, structured, and flagged when they change.",
+    "mark": "1,099",
+    "markcap": "programmes in the catalogue (owner-reported)",
+    "id": "cover"
+   },
+   {
+    "kind": "cards",
+    "id": "problem",
+    "tone": "light",
+    "eyebrow": "The problem",
+    "h": "Requirements change every intake, quietly",
+    "items": [
+     [
+      "Spread across pages",
+      "Status, opening date, deadline, fee, CGPA and English rules sit on separate university pages."
+     ],
+     [
+      "Stale spreadsheets",
+      "Copied once into a sheet, they drift out of date without anyone noticing."
+     ],
+     [
+      "Expensive mistakes",
+      "A wrong deadline or English rule costs a student an application window."
+     ]
+    ]
+   },
+   {
+    "kind": "statement",
+    "id": "idea",
+    "eyebrow": "The idea",
+    "text": "Read the source. Extract the rules. Flag what changed, and let a person approve it."
+   },
+   {
+    "kind": "flow",
+    "id": "pipeline",
+    "eyebrow": "How it works",
+    "h": "From university page to a reviewed catalogue",
+    "cols": 5,
+    "hot": [
+     2
+    ],
+    "items": [
+     [
+      "Import",
+      "Existing Excel catalogue loads in bulk."
+     ],
+     [
+      "Read on schedule",
+      "APScheduler re-reads linked university pages."
+     ],
+     [
+      "Extract criteria",
+      "Gemini or OpenAI, with a regex fallback."
+     ],
+     [
+      "Flag changes",
+      "Snapshots show what moved since last read."
+     ],
+     [
+      "Review & export",
+      "Staff check, then export to Excel."
+     ]
+    ]
+   },
+   {
+    "kind": "compare",
+    "id": "compare",
+    "eyebrow": "Why it’s different",
+    "h": "Reliable even when the AI isn’t there",
+    "rows": [
+     [
+      "AI dependency",
+      "Scraper stops when the API key or model fails",
+      "AI is optional; a deterministic regex path always runs"
+     ],
+     [
+      "Freshness",
+      "Manual re-check before each intake",
+      "Scheduled re-reading with link snapshots and change flags"
+     ],
+     [
+      "Traceability",
+      "Copied values with no source",
+      "Every programme linked to the pages it came from"
+     ],
+     [
+      "Adoption",
+      "A new tool staff must learn",
+      "Excel in, Excel out: the team keeps its workflow"
+     ],
+     [
+      "Cost control",
+      "Whole pages sent to a model",
+      "Input text capped so prompts stay bounded"
+     ]
+    ]
+   },
+   {
+    "kind": "split",
+    "id": "admin",
+    "eyebrow": "Structured, behind a sign-in",
+    "h": "Country → university → programme → requirements",
+    "img": "media/tour/tour8.webp",
+    "alt": "Admissions Reader admin sign-in page",
+    "bullets": [
+     "FastAPI service with an admin dashboard.",
+     "JWT for admins; integration API keys stored encrypted.",
+     "Public university pages only: no student data.",
+     "The database is rebuilt by script and never committed."
+    ]
+   },
+   {
+    "kind": "nums",
+    "id": "numbers",
+    "eyebrow": "Scale",
+    "h": "One catalogue for the whole team",
+    "small": true,
+    "items": [
+     [
+      "108",
+      "universities",
+      "Reported by the owner"
+     ],
+     [
+      "1,099",
+      "programmes",
+      "Reported by the owner"
+     ]
+    ],
+    "source": "Owner-reported, 2026. The public repository ships no data, so these counts could not be checked independently."
+   },
+   {
+    "kind": "close",
+    "eyebrow": "What’s next",
+    "h": "Make the catalogue checkable",
+    "next": [
+     [
+      "Sample catalogue",
+      "Publish a sanitised sample so the counts can be verified."
+     ],
+     [
+      "Feeds Match Maker",
+      "Requirements captured here are what matching depends on."
+     ]
+    ],
+    "links": [
+     [
+      "Source",
+      "github.com/awaisiqbal-dev/readersh"
+     ],
+     [
+      "Stack",
+      "Python · FastAPI · SQLAlchemy 2 · Pydantic v2 · PostgreSQL / SQLite"
+     ],
+     [
+      "Email",
+      "hafizawaisiqbal40@gmail.com"
+     ]
+    ],
+    "id": "close"
+   }
+  ]
+ },
+ "csr": {
+  "title": "CSR — Chat Audit System",
+  "short": "CSR",
+  "slides": [
+   {
+    "kind": "cover",
+    "eyebrow": "Operations · Service quality",
+    "title": "CSR — Chat Audit System",
+    "lede": "Know who replied, how fast, and which leads are still waiting, without reading every chat.",
+    "img": "media/tour/csrlogin.webp",
+    "alt": "CSR administrator sign-in page",
+    "id": "cover"
+   },
+   {
+    "kind": "cards",
+    "id": "problem",
+    "tone": "light",
+    "eyebrow": "The problem",
+    "h": "Managers were auditing chats by hand",
+    "items": [
+     [
+      "Hours of reading",
+      "Quality checks meant scrolling through counsellor conversations one by one."
+     ],
+     [
+      "Guessed response times",
+      "Nobody could say how fast a counsellor actually answered."
+     ],
+     [
+      "Leads left waiting",
+      "Unanswered customers were found late, or never."
+     ]
+    ]
+   },
+   {
+    "kind": "statement",
+    "id": "idea",
+    "eyebrow": "The idea",
+    "text": "Counts and timings never depend on AI. Only the narrative does."
+   },
+   {
+    "kind": "flow",
+    "id": "pipeline",
+    "eyebrow": "How it works",
+    "h": "From chat to audit report",
+    "cols": 5,
+    "hot": [
+     2
+    ],
+    "items": [
+     [
+      "Sync",
+      "Employee Chrome extension syncs authorised chats."
+     ],
+     [
+      "Store",
+      "FastAPI + PostgreSQL, de-duplicated per message."
+     ],
+     [
+      "Measure",
+      "Deterministic metrics from named constants."
+     ],
+     [
+      "Audit",
+      "Worker builds PDF reports, optional AI narrative."
+     ],
+     [
+      "Review",
+      "Admin portal: approvals, filters, charts."
+     ]
+    ]
+   },
+   {
+    "kind": "nums",
+    "id": "rules",
+    "eyebrow": "Metrics you can check by hand",
+    "h": "Two replies: 7 min and 12 min. Average: 9 min 30 s",
+    "small": true,
+    "items": [
+     [
+      "1 turn",
+      "per customer burst",
+      "Consecutive messages collapse into one turn"
+     ],
+     [
+      "N/A",
+      "not zero",
+      "When nothing was answered, there is no average"
+     ],
+     [
+      "5",
+      "reply states",
+      "Replied, Awaiting reply, No reply, No action, Unknown"
+     ]
+    ],
+    "source": "Rules from AUDIT_METRICS_CRITERIA_2026-11-18.md in the public repository; reproduced in the portfolio’s chat audit demo on synthetic data."
+   },
+   {
+    "kind": "compare",
+    "id": "compare",
+    "eyebrow": "Why it’s different",
+    "h": "Audits a manager can defend",
+    "rows": [
+     [
+      "Scores",
+      "An AI summary decides the numbers",
+      "Deterministic metrics; AI only writes the narrative"
+     ],
+     [
+      "Missing data",
+      "Treated as zero or guessed",
+      "Excluded and reported; undated records never guessed"
+     ],
+     [
+      "Lead priority",
+      "Gut feel",
+      "CGPA bands stated in the chat: 3.7+, 3.1+, 2.6+"
+     ],
+     [
+      "AI provider",
+      "Locked to one vendor",
+      "Adapter: Gemini for testing, Claude for production"
+     ],
+     [
+      "Evidence",
+      "Screenshots in a group chat",
+      "PDF audit reports with date-range filters"
+     ]
+    ]
+   },
+   {
+    "kind": "cards",
+    "id": "trust",
+    "eyebrow": "Trust",
+    "h": "Built around consent, and honest about its limits",
+    "items": [
+     [
+      "Authorised use",
+      "Only company accounts; employees are told about periodic syncing when they sign up."
+     ],
+     [
+      "Known risk",
+      "The repository itself flags that reading chats from the page is fragile and carries platform-policy risk."
+     ],
+     [
+      "Status",
+      "Versions 3 to 4.13 documented. Deployment not independently verified; voice analysis partly deferred."
+     ]
+    ]
+   },
+   {
+    "kind": "close",
+    "eyebrow": "Close",
+    "h": "From reading chats to reading a report",
+    "links": [
+     [
+      "Source",
+      "github.com/awaisiqbal-dev/csr"
+     ],
+     [
+      "Stack",
+      "Python · FastAPI · PostgreSQL · Chrome extension (MV3) · Docker"
+     ],
+     [
+      "Email",
+      "hafizawaisiqbal40@gmail.com"
+     ]
+    ],
+    "id": "close"
+   }
+  ]
+ },
+ "claritytrack": {
+  "title": "ClarityTrack",
+  "short": "ClarityTrack",
+  "slides": [
+   {
+    "kind": "cover",
+    "eyebrow": "Operations · Remote work",
+    "title": "ClarityTrack",
+    "lede": "Transparent work-from-home tracking for many companies: visibility for managers, without surveillance.",
+    "img": "media/tour/clarity2.webp",
+    "alt": "ClarityTrack page explaining how staff install the app from a browser",
+    "id": "cover"
+   },
+   {
+    "kind": "cards",
+    "id": "problem",
+    "tone": "light",
+    "eyebrow": "The problem",
+    "h": "Remote teams trade trust for visibility",
+    "items": [
+     [
+      "Covert tools",
+      "Keystroke loggers and hidden screenshots damage trust and morale."
+     ],
+     [
+      "Busy is not done",
+      "Online time says little about what was actually delivered."
+     ],
+     [
+      "One size per company",
+      "Agencies and groups need separate, isolated teams."
+     ]
+    ]
+   },
+   {
+    "kind": "statement",
+    "id": "idea",
+    "eyebrow": "The idea",
+    "text": "Track the work, not the person."
+   },
+   {
+    "kind": "flow",
+    "id": "flow",
+    "eyebrow": "How it works",
+    "h": "From sign-up to a weekly report",
+    "cols": 5,
+    "hot": [
+     3
+    ],
+    "items": [
+     [
+      "Register",
+      "Employee self-registers, stays pending."
+     ],
+     [
+      "Approve",
+      "Company admin approves the account."
+     ],
+     [
+      "Work session",
+      "Sessions, breaks and idle signals, after a notice."
+     ],
+     [
+      "Submit & review",
+      "Manager approves, asks for revision or rejects."
+     ],
+     [
+      "Report",
+      "Day to year, exported to CSV."
+     ]
+    ]
+   },
+   {
+    "kind": "compare",
+    "id": "compare",
+    "eyebrow": "Why it’s different",
+    "h": "Visibility people can agree to",
+    "rows": [
+     [
+      "Monitoring",
+      "Keystrokes, clipboard, hidden screenshots",
+      "Tab activity only; no keystroke or clipboard capture"
+     ],
+     [
+      "Idle time",
+      "Treated as a verdict",
+      "A signal for context, never a productivity score"
+     ],
+     [
+      "Consent",
+      "Installed silently",
+      "Monitoring notice acknowledged before every session"
+     ],
+     [
+      "Install",
+      "App store or device management",
+      "A browser app (PWA) from a company link; Electron optional"
+     ],
+     [
+      "Companies",
+      "One shared workspace",
+      "Tenant isolation, with its own test script"
+     ]
+    ]
+   },
+   {
+    "kind": "split",
+    "id": "tenants",
+    "tone": "light",
+    "eyebrow": "Multi-company by design",
+    "h": "One platform, many isolated companies",
+    "img": "media/tour/clarity1.webp",
+    "alt": "ClarityTrack first-run screen to create the super admin",
+    "bullets": [
+     "Super admin creates companies with a setup secret.",
+     "Company admins, managers and employees per tenant.",
+     "Each tenant only ever sees its own data.",
+     "scrypt-hashed passwords and httpOnly session cookies."
+    ]
+   },
+   {
+    "kind": "cards",
+    "id": "stack",
+    "eyebrow": "Honest status",
+    "h": "An MVP with a clear path",
+    "items": [
+     [
+      "Built with",
+      "Next.js App Router, React, TypeScript, Tailwind CSS, shadcn/ui; Docker, Railway and Render configs."
+     ],
+     [
+      "Today",
+      "MVP on a JSON file store; screenshot “evidence” in the MVP is explicitly simulated."
+     ],
+     [
+      "Next (planned)",
+      "PostgreSQL, single sign-on and emailed reports, listed as Phase 2."
+     ]
+    ]
+   },
+   {
+    "kind": "close",
+    "eyebrow": "Close",
+    "h": "Clarity for managers, dignity for staff",
+    "links": [
+     [
+      "Source",
+      "github.com/awaisiqbal-dev/claritytrack"
+     ],
+     [
+      "Email",
+      "hafizawaisiqbal40@gmail.com"
+     ],
+     [
+      "Built by",
+      "Awais Iqbal, Lahore"
+     ]
+    ],
+    "id": "close"
+   }
+  ]
+ },
+ "atms": {
+  "title": "ATMS — ScholarshipHive attendance",
+  "short": "ATMS",
+  "slides": [
+   {
+    "kind": "cover",
+    "eyebrow": "Operations · Attendance",
+    "title": "ATMS",
+    "lede": "Attendance, shifts and daily reports, verified by the office network instead of trust.",
+    "mark": "Wi-Fi",
+    "markcap": "check-in only on an admin-approved network",
+    "id": "cover"
+   },
+   {
+    "kind": "cards",
+    "id": "problem",
+    "tone": "light",
+    "eyebrow": "The problem",
+    "h": "Attendance nobody fully trusts",
+    "items": [
+     [
+      "Manual registers",
+      "Paper and self-reported check-ins are easy to fill in for someone else."
+     ],
+     [
+      "Shift confusion",
+      "Day and night shifts make “late” hard to judge fairly."
+     ],
+     [
+      "No live view",
+      "Admins see who came in only after the day is over."
+     ]
+    ]
+   },
+   {
+    "kind": "statement",
+    "id": "idea",
+    "eyebrow": "The idea",
+    "text": "You can only check in from the office network."
+   },
+   {
+    "kind": "flow",
+    "id": "flow",
+    "eyebrow": "How it works",
+    "h": "From the front door to the dashboard",
+    "cols": 5,
+    "hot": [
+     0
+    ],
+    "items": [
+     [
+      "Approved network",
+      "Router BSSID matches an admin-approved list."
+     ],
+     [
+      "Auto check-in",
+      "Flutter app checks in without a tap."
+     ],
+     [
+      "Server rules",
+      "One record a day; grace per employee’s shift."
+     ],
+     [
+      "Live dashboard",
+      "SignalR pushes changes; polling as safety net."
+     ],
+     [
+      "Reports",
+      "Daily reports with files; push reminders via FCM."
+     ]
+    ]
+   },
+   {
+    "kind": "compare",
+    "id": "compare",
+    "eyebrow": "Why it’s different",
+    "h": "Rules the server enforces, not the phone",
+    "rows": [
+     [
+      "Proof of presence",
+      "GPS or a button, easy to fake",
+      "Router BSSID of an approved network, not the Wi-Fi name"
+     ],
+     [
+      "Rules",
+      "Decided by the app",
+      "Server-enforced: one record a day, shift-relative grace"
+     ],
+     [
+      "Live view",
+      "Refresh or export",
+      "Real-time dashboard over SignalR, with polling fallback"
+     ],
+     [
+      "Fair rates",
+      "Counted from account creation",
+      "Counted from each person’s first real attendance"
+     ],
+     [
+      "Security",
+      "Unlimited sign-in attempts",
+      "Lockout after 5 failures, 15-minute cooldown"
+     ]
+    ]
+   },
+   {
+    "kind": "cards",
+    "id": "arch",
+    "eyebrow": "Under the hood",
+    "h": "One back end, two front doors",
+    "items": [
+     [
+      "ASP.NET Core (.NET 10)",
+      "One project serves the Razor admin panel (cookie auth) and the JSON API for the app (JWT)."
+     ],
+     [
+      "Shared data",
+      "Both use one EF Core context over PostgreSQL, deployed with Docker on Railway."
+     ],
+     [
+      "Status",
+      "The repository states it is deployed and in company-wide use; not independently verified. Android-first."
+     ]
+    ]
+   },
+   {
+    "kind": "close",
+    "eyebrow": "Close",
+    "h": "Attendance that settles arguments",
+    "links": [
+     [
+      "Source",
+      "github.com/awaisiqbal-dev/scholarshiphive"
+     ],
+     [
+      "Stack",
+      "ASP.NET Core · EF Core · PostgreSQL · SignalR · Flutter · FCM"
+     ],
+     [
+      "Email",
+      "hafizawaisiqbal40@gmail.com"
+     ]
+    ],
+    "id": "close"
+   }
+  ]
+ },
+ "ai-resume-analyzer": {
+  "title": "AI Resume Analyzer",
+  "short": "Resume Analyzer",
+  "slides": [
+   {
+    "kind": "cover",
+    "eyebrow": "AI tools · Prototype",
+    "title": "AI Resume Analyzer",
+    "lede": "See how a résumé reads against a target role, with matched and missing skills, before a recruiter does.",
+    "img": "media/tour/resume1.webp",
+    "alt": "Resume analyzer upload screen with a role selector",
+    "id": "cover"
+   },
+   {
+    "kind": "cards",
+    "id": "problem",
+    "tone": "light",
+    "eyebrow": "The problem",
+    "h": "Candidates apply blind",
+    "items": [
+     [
+      "No feedback",
+      "Most applications get no response, so people never learn what was missing."
+     ],
+     [
+      "Generic advice",
+      "Tips rarely relate to the specific role being applied for."
+     ],
+     [
+      "Cost",
+      "Many tools charge per check or need an account."
+     ]
+    ]
+   },
+   {
+    "kind": "flow",
+    "id": "flow",
+    "eyebrow": "How it works",
+    "h": "Six steps from file to feedback",
+    "cols": 6,
+    "hot": [
+     4
+    ],
+    "items": [
+     [
+      "Upload",
+      "PDF or DOCX résumé."
+     ],
+     [
+      "Extract",
+      "pdfplumber and python-docx."
+     ],
+     [
+      "Clean",
+      "NLTK text preprocessing."
+     ],
+     [
+      "Vectorise",
+      "Saved TF-IDF model."
+     ],
+     [
+      "Score",
+      "Trained scikit-learn model."
+     ],
+     [
+      "Explain",
+      "Matched and missing skills, tips."
+     ]
+    ]
+   },
+   {
+    "kind": "split",
+    "id": "ready",
+    "eyebrow": "In use",
+    "h": "Pick a role, upload, analyse",
+    "img": "media/tour/resume3.webp",
+    "alt": "Resume analyzer screen ready to analyse a chosen role",
+    "bullets": [
+     "Roles come from a built-in job list.",
+     "Each role carries its own required skills.",
+     "Results list strengths, gaps and suggestions.",
+     "Runs as a Streamlit app."
+    ]
+   },
+   {
+    "kind": "compare",
+    "id": "compare",
+    "eyebrow": "Why it’s different",
+    "h": "Small, free and explainable",
+    "rows": [
+     [
+      "Running cost",
+      "A paid language-model call per résumé",
+      "A classical model that runs free, no API key"
+     ],
+     [
+      "Explanation",
+      "One opaque score",
+      "Matched and missing skills listed per role"
+     ],
+     [
+      "Privacy",
+      "Résumé sent to a third-party service",
+      "Processed inside the app session"
+     ],
+     [
+      "Honesty",
+      "Claims of deep understanding",
+      "Limits stated: TF-IDF misses phrasing; no accuracy figure yet"
+     ]
+    ]
+   },
+   {
+    "kind": "close",
+    "eyebrow": "What’s next",
+    "h": "From prototype to a measured tool",
+    "next": [
+     [
+      "Evaluation set",
+      "Publish test résumés and an accuracy figure."
+     ],
+     [
+      "Smarter matching",
+      "Explore language models where they beat TF-IDF, measured, not assumed."
+     ]
+    ],
+    "links": [
+     [
+      "Source",
+      "github.com/Awaisiqbal-Code/resume-analyzer"
+     ],
+     [
+      "Email",
+      "hafizawaisiqbal40@gmail.com"
+     ]
+    ],
+    "id": "close"
+   }
+  ]
+ },
+ "dubai-real-estate": {
+  "title": "Dubai Real Estate Website",
+  "short": "This project",
+  "slides": [
+   {
+    "kind": "cover",
+    "eyebrow": "Client work · Full stack",
+    "title": "Dubai Real Estate Website",
+    "lede": "A full-stack property website delivered for a real-estate business in Dubai.",
+    "mark": "MERN",
+    "markcap": "React · Node.js · MongoDB (owner-reported)",
+    "id": "cover"
+   },
+   {
+    "kind": "cards",
+    "id": "brief",
+    "tone": "light",
+    "eyebrow": "The brief",
+    "h": "A web presence backed by its own listings data",
+    "items": [
+     [
+      "Front end",
+      "React interface for the client’s prospective buyers."
+     ],
+     [
+      "Back end",
+      "Node.js server built by Awais."
+     ],
+     [
+      "Database",
+      "MongoDB connected to the site, per the CV."
+     ]
+    ],
+    "note": "Owner-reported. No repository, live link or screenshots were available to verify further."
+   },
+   {
+    "kind": "statement",
+    "id": "idea",
+    "eyebrow": "The difference",
+    "text": "A site that runs on its own data, not a static brochure."
+   },
+   {
+    "kind": "close",
+    "eyebrow": "Close",
+    "h": "Full stack, delivered for a client",
+    "links": [
+     [
+      "Role",
+      "Front end and back end with a connected MongoDB database (owner-reported)"
+     ],
+     [
+      "Email",
+      "hafizawaisiqbal40@gmail.com"
+     ]
+    ],
+    "id": "close"
+   }
+  ]
+ },
+ "creativeroots": {
+  "title": "CreativeRoots",
+  "short": "CreativeRoots",
+  "slides": [
+   {
+    "kind": "cover",
+    "eyebrow": "Client work · Website",
+    "title": "CreativeRoots",
+    "lede": "A product-led website for a corporate branding, gifting and printing company in Pakistan.",
+    "img": "media/tour/roots1.webp",
+    "alt": "CreativeRoots home page with a custom stickers banner and hot products",
+    "id": "cover"
+   },
+   {
+    "kind": "cards",
+    "id": "problem",
+    "tone": "light",
+    "eyebrow": "The problem",
+    "h": "Corporate buyers want to see it, price it and order it",
+    "items": [
+     [
+      "Hidden catalogues",
+      "Many print shops show a brochure and ask buyers to call for everything."
+     ],
+     [
+      "Slow ordering",
+      "Quotes by phone or email take days to turn around."
+     ],
+     [
+      "Hard to find",
+      "Thin sites without basic search signals stay invisible."
+     ]
+    ]
+   },
+   {
+    "kind": "statement",
+    "id": "idea",
+    "eyebrow": "The idea",
+    "text": "From browsing to a WhatsApp order in one tap."
+   },
+   {
+    "kind": "trio",
+    "id": "tour",
+    "eyebrow": "What it does",
+    "h": "A shop, not a brochure",
+    "items": [
+     [
+      "media/tour/tour0.webp",
+      "Shop page listing customisable products with prices",
+      "Shop all products",
+      "Customisable products with prices, quantity and add to cart."
+     ],
+     [
+      "media/tour/tour1.webp",
+      "Product detail page with gallery and WhatsApp order button",
+      "Product detail",
+      "Gallery, stock state and a direct “Order on WhatsApp” action."
+     ],
+     [
+      "media/tour/tour2.webp",
+      "Store finder page with map and opening hours",
+      "Find a store",
+      "Address with an embedded map, hours and directions."
+     ]
+    ]
+   },
+   {
+    "kind": "compare",
+    "id": "compare",
+    "eyebrow": "Why it’s different",
+    "h": "Built for how these buyers actually order",
+    "rows": [
+     [
+      "Ordering",
+      "Contact form and a callback",
+      "“Order on WhatsApp” on product pages and throughout"
+     ],
+     [
+      "Breadth",
+      "One page of services",
+      "Home, services, shop, categories, collections, product, store finder, order tracking, contact"
+     ],
+     [
+      "Speed",
+      "Heavy page builder and plugins",
+      "Plain HTML, CSS and JavaScript on Vercel"
+     ],
+     [
+      "Findability",
+      "No technical basics",
+      "sitemap.xml, robots.txt, custom 404 and security headers"
+     ]
+    ]
+   },
+   {
+    "kind": "close",
+    "eyebrow": "Close",
+    "h": "Designed and deployed end to end",
+    "links": [
+     [
+      "Source",
+      "github.com/Awaisiqbal-Code/creative-roots"
+     ],
+     [
+      "Domain",
+      "Configured for creativeroots.pk"
+     ],
+     [
+      "Email",
+      "hafizawaisiqbal40@gmail.com"
+     ]
+    ],
+    "notes": "No client results are claimed. Confirm the client is happy for its brand to appear before presenting publicly.",
+    "id": "close"
+   }
+  ]
+ }
+}
